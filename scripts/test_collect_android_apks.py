@@ -47,7 +47,7 @@ class CollectAndroidApksTest(unittest.TestCase):
             root = Path(directory)
             self.metadata(root, "izzy", ["universal"])
             collect(root, root / "dist", "14.0.0-rc0", "izzy")
-            self.assertEqual({"Metrolist-izzy.apk"}, {path.name for path in (root / "dist").iterdir()})
+            self.assertEqual({"Meld-izzy.apk"}, {path.name for path in (root / "dist").iterdir()})
 
     def test_nightly_build_metadata_version(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -56,7 +56,7 @@ class CollectAndroidApksTest(unittest.TestCase):
             metadata["elements"][0]["versionName"] = "14.0.0+abcdef0"
             (root / "output-metadata.json").write_text(json.dumps(metadata))
             collect(root, root / "dist", "14.0.0+abcdef0", "release")
-            self.assertTrue((root / "dist/Metrolist.apk").is_file())
+            self.assertTrue((root / "dist/Meld.apk").is_file())
             with self.assertRaises(ValueError):
                 collect(root, root / "other", "14.0.0", "release")
 
