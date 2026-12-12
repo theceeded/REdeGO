@@ -309,9 +309,9 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             ndk.debugSymbolLevel = "FULL"
-            manifestPlaceholders["appLabel"] = "Meld"
+            manifestPlaceholders["appLabel"] = "REdeGO"
             proguardFiles(
-                getDefaultProguardFile("proguard-android-optimize.txt"),
+            getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
             signingConfig = if (hasReleaseSigning) signingConfigs["release"] else null
@@ -332,7 +332,7 @@ android {
         }
         debug {
             applicationIdSuffix = ".debug"
-            manifestPlaceholders["appLabel"] = "Meld Debug"
+            manifestPlaceholders["appLabel"] = "REdeGO Debug"
         }
     }
 
