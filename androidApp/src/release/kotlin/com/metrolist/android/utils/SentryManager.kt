@@ -5,9 +5,10 @@
 
 package com.metrolist.android.utils
 
+
+import android.app.Application
 import com.meld.sendMeldReportsToSentry
 import com.meld.stopMeldReports
-import android.app.Application
 import com.metrolist.shared.BuildConfig
 import com.metrolist.shared.playback.PlaybackClientStats
 import com.metrolist.shared.settings.Settings
@@ -20,6 +21,7 @@ import com.metrolist.shared.utils.sendPlaybackClientStats
 import io.sentry.Sentry
 import io.sentry.SentryOptions
 import io.sentry.android.core.SentryAndroid
+
 
 internal fun androidSentryRelease(version: String): String = "com.meld.app@$version"
 
